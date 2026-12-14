@@ -5,6 +5,7 @@
 <!-- id: th3pool.layout-lens -->
 <!-- Badges -->
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Publish VS Code Extension](https://github.com/th3fishmk/layout-lens/actions/workflows/publish.yml/badge.svg)](https://github.com/th3fishmk/layout-lens/actions/workflows/publish.yml)
 
 Better visualization of CSS Flexbox and Grid properties, color-coded for easy identification of containers and children, including shared properties.
 
